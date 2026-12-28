@@ -7,6 +7,7 @@
       "version": "1.0",
       "description": "Показывает модель устройства, версию Android, ядро, память, хранилище и время работы.",
       "script": "scripts/sysinfo.sh",
+      "sha256": "f93dc72d06b33429ec62ca0c754316b34d5573690cadee49ff69cea52b9212e6",
       "commands": ["sysinfo"]
     },
     {
@@ -15,6 +16,7 @@
       "version": "1.0",
       "description": "Выводит сетевые свойства устройства, DNS и список интерфейсов.",
       "script": "scripts/netinfo.sh",
+      "sha256": "34e05c574455f2ce5a0fa80bd1deb9748528662b9a26ba5d12425bb7b343ace4",
       "commands": ["netinfo"]
     },
     {
@@ -23,6 +25,7 @@
       "version": "1.0",
       "description": "Показывает занятое место на разделах и размер рабочей папки терминала.",
       "script": "scripts/disk.sh",
+      "sha256": "dfc00c310e074b15e1a6a76a283de4f367ce54b56baec1aa13cd342795c64483",
       "commands": ["disk"]
     },
     {
@@ -31,6 +34,7 @@
       "version": "1.0",
       "description": "Быстрые заметки в терминале: notes add текст, notes list, notes clear.",
       "script": "scripts/notes.sh",
+      "sha256": "9a8a4fc43dc1aeb00e03ec1e27b0c11183008d00c6c87e51150f2dfa6e9d1a64",
       "commands": ["notes"]
     },
     {
@@ -39,6 +43,7 @@
       "version": "1.0",
       "description": "Целочисленная арифметика: calc 2+2*2, поддержка скобок и процентов.",
       "script": "scripts/calc.sh",
+      "sha256": "228be537a8220aeefe14c8f3d524fa69c49759ca67ebf090394cd40690b54c8e",
       "commands": ["calc"]
     }
   ]
